@@ -626,12 +626,12 @@ const RAW_RUNTIME_STATE =
       "npm:0.4.3"\
     ],\
     [\
-      "@isaacs/cliui",\
-      "npm:9.0.0"\
-    ],\
-    [\
       "@isaacs/fs-minipass",\
       "npm:4.0.1"\
+    ],\
+    [\
+      "@isaacs/nonrecursive-glob-match",\
+      "npm:1.1.0"\
     ],\
     [\
       "@istanbuljs/load-nyc-config",\
@@ -1631,7 +1631,7 @@ const RAW_RUNTIME_STATE =
     ],\
     [\
       "cross-spawn",\
-      "npm:7.0.6"\
+      "npm:7.1.2"\
     ],\
     [\
       "css-blank-pseudo",\
@@ -2078,10 +2078,6 @@ const RAW_RUNTIME_STATE =
       "npm:1.0.0"\
     ],\
     [\
-      "foreground-child",\
-      "npm:3.3.1"\
-    ],\
-    [\
       "fraction.js",\
       "npm:5.3.4"\
     ],\
@@ -2167,7 +2163,7 @@ const RAW_RUNTIME_STATE =
     ],\
     [\
       "glob",\
-      "npm:11.1.0"\
+      "npm:15.0.5"\
     ],\
     [\
       "glob-parent",\
@@ -2576,10 +2572,6 @@ const RAW_RUNTIME_STATE =
     [\
       "iterator.prototype",\
       "npm:1.1.5"\
-    ],\
-    [\
-      "jackspeak",\
-      "npm:4.2.3"\
     ],\
     [\
       "jake",\
@@ -3072,10 +3064,6 @@ const RAW_RUNTIME_STATE =
     [\
       "p-try",\
       "npm:2.2.0"\
-    ],\
-    [\
-      "package-json-from-dist",\
-      "npm:1.0.1"\
     ],\
     [\
       "param-case",\
@@ -4108,11 +4096,11 @@ const RAW_RUNTIME_STATE =
           ["@types/postcss-preset-env", "npm:7.7.0"],\
           ["@wordpress/browserslist-config", "npm:6.57.0"],\
           ["clean-css", "npm:5.3.3"],\
-          ["cross-spawn", "npm:7.0.6"],\
+          ["cross-spawn", "npm:7.1.2"],\
           ["ejs", "npm:3.1.10"],\
           ["eslint", "virtual:1638d8a1a2d593b8169ffe9d70f3c9e9d1509d2f5963ba8fea516113e9e47063b31f182107f616b8cf93bd7e0d863174da1e8f027f01dffdc7988bf1eec9ba20#npm:9.39.5"],\
           ["fs-extra", "npm:7.0.1"],\
-          ["glob", "npm:11.1.0"],\
+          ["glob", "npm:15.0.5"],\
           ["grunt", "npm:1.6.3"],\
           ["grunt-contrib-compress", "npm:2.0.0"],\
           ["grunt-contrib-watch", "npm:1.1.0"],\
@@ -8705,21 +8693,21 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["@isaacs/cliui", [\
-      ["npm:9.0.0", {\
-        "packageLocation": "./.yarn/cache/@isaacs-cliui-npm-9.0.0-f5b610cfb2-971063b729.zip/node_modules/@isaacs/cliui/",\
-        "packageDependencies": [\
-          ["@isaacs/cliui", "npm:9.0.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
     ["@isaacs/fs-minipass", [\
       ["npm:4.0.1", {\
         "packageLocation": "./.yarn/cache/@isaacs-fs-minipass-npm-4.0.1-677026e841-c25b6dc159.zip/node_modules/@isaacs/fs-minipass/",\
         "packageDependencies": [\
           ["@isaacs/fs-minipass", "npm:4.0.1"],\
           ["minipass", "npm:7.1.3"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@isaacs/nonrecursive-glob-match", [\
+      ["npm:1.1.0", {\
+        "packageLocation": "./.yarn/cache/@isaacs-nonrecursive-glob-match-npm-1.1.0-93d6912161-89f8535f3d.zip/node_modules/@isaacs/nonrecursive-glob-match/",\
+        "packageDependencies": [\
+          ["@isaacs/nonrecursive-glob-match", "npm:1.1.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -9207,11 +9195,11 @@ const RAW_RUNTIME_STATE =
           ["@types/postcss-preset-env", "npm:7.7.0"],\
           ["@wordpress/browserslist-config", "npm:6.57.0"],\
           ["clean-css", "npm:5.3.3"],\
-          ["cross-spawn", "npm:7.0.6"],\
+          ["cross-spawn", "npm:7.1.2"],\
           ["ejs", "npm:3.1.10"],\
           ["eslint", "virtual:1638d8a1a2d593b8169ffe9d70f3c9e9d1509d2f5963ba8fea516113e9e47063b31f182107f616b8cf93bd7e0d863174da1e8f027f01dffdc7988bf1eec9ba20#npm:9.39.5"],\
           ["fs-extra", "npm:7.0.1"],\
-          ["glob", "npm:11.1.0"],\
+          ["glob", "npm:15.0.5"],\
           ["grunt", "npm:1.6.3"],\
           ["grunt-contrib-compress", "npm:2.0.0"],\
           ["grunt-contrib-watch", "npm:1.1.0"],\
@@ -11976,6 +11964,14 @@ const RAW_RUNTIME_STATE =
           ["brace-expansion", "npm:5.0.12"]\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["npm:5.1.5", {\
+        "packageLocation": "./.yarn/cache/brace-expansion-npm-5.1.5-5b8e3516a7-7ac95d9976.zip/node_modules/brace-expansion/",\
+        "packageDependencies": [\
+          ["balanced-match", "npm:4.0.4"],\
+          ["brace-expansion", "npm:5.1.5"]\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["braces", [\
@@ -12511,10 +12507,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["cross-spawn", [\
-      ["npm:7.0.6", {\
-        "packageLocation": "./.yarn/cache/cross-spawn-npm-7.0.6-264bddf921-053ea8b213.zip/node_modules/cross-spawn/",\
+      ["npm:7.1.2", {\
+        "packageLocation": "./.yarn/cache/cross-spawn-npm-7.1.2-245e411f90-cecdc14ace.zip/node_modules/cross-spawn/",\
         "packageDependencies": [\
-          ["cross-spawn", "npm:7.0.6"],\
+          ["cross-spawn", "npm:7.1.2"],\
           ["path-key", "npm:3.1.1"],\
           ["shebang-command", "npm:2.0.0"],\
           ["which", "npm:2.0.2"]\
@@ -13294,7 +13290,7 @@ const RAW_RUNTIME_STATE =
           ["@types/jiti", null],\
           ["ajv", "npm:6.15.0"],\
           ["chalk", "npm:4.1.2"],\
-          ["cross-spawn", "npm:7.0.6"],\
+          ["cross-spawn", "npm:7.1.2"],\
           ["debug", "virtual:518d76e9e5343bed9e4eae81ab3a73e9102a9f4b9b4877e2b37b5deee86113f72e6325506ac9ade4c434da4d0ea20c3c403a851dbed4a0c876704828c1008505#npm:4.4.3"],\
           ["escape-string-regexp", "npm:4.0.0"],\
           ["eslint", "virtual:1638d8a1a2d593b8169ffe9d70f3c9e9d1509d2f5963ba8fea516113e9e47063b31f182107f616b8cf93bd7e0d863174da1e8f027f01dffdc7988bf1eec9ba20#npm:9.39.5"],\
@@ -13958,7 +13954,7 @@ const RAW_RUNTIME_STATE =
       ["npm:5.1.1", {\
         "packageLocation": "./.yarn/cache/execa-npm-5.1.1-191347acf5-c8e615235e.zip/node_modules/execa/",\
         "packageDependencies": [\
-          ["cross-spawn", "npm:7.0.6"],\
+          ["cross-spawn", "npm:7.1.2"],\
           ["execa", "npm:5.1.1"],\
           ["get-stream", "npm:6.0.1"],\
           ["human-signals", "npm:2.1.0"],\
@@ -14326,17 +14322,6 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["foreground-child", [\
-      ["npm:3.3.1", {\
-        "packageLocation": "./.yarn/cache/foreground-child-npm-3.3.1-b7775fda04-8986e4af24.zip/node_modules/foreground-child/",\
-        "packageDependencies": [\
-          ["cross-spawn", "npm:7.0.6"],\
-          ["foreground-child", "npm:3.3.1"],\
-          ["signal-exit", "npm:4.1.0"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
     ["fraction.js", [\
       ["npm:5.3.4", {\
         "packageLocation": "./.yarn/cache/fraction.js-npm-5.3.4-52b06f74c0-f90079fe9b.zip/node_modules/fraction.js/",\
@@ -14563,19 +14548,6 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["glob", [\
-      ["npm:11.1.0", {\
-        "packageLocation": "./.yarn/cache/glob-npm-11.1.0-9420ed5efe-1ceae07f23.zip/node_modules/glob/",\
-        "packageDependencies": [\
-          ["foreground-child", "npm:3.3.1"],\
-          ["glob", "npm:11.1.0"],\
-          ["jackspeak", "npm:4.2.3"],\
-          ["minimatch", "npm:10.2.6"],\
-          ["minipass", "npm:7.1.3"],\
-          ["package-json-from-dist", "npm:1.0.1"],\
-          ["path-scurry", "npm:2.0.2"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
       ["npm:13.0.6", {\
         "packageLocation": "./.yarn/cache/glob-npm-13.0.6-864eb0cece-269c236f11.zip/node_modules/glob/",\
         "packageDependencies": [\
@@ -14583,6 +14555,15 @@ const RAW_RUNTIME_STATE =
           ["minimatch", "npm:10.2.6"],\
           ["minipass", "npm:7.1.3"],\
           ["path-scurry", "npm:2.0.2"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:15.0.5", {\
+        "packageLocation": "./.yarn/cache/glob-npm-15.0.5-76bbcd514d-c9be7e7a5e.zip/node_modules/glob/",\
+        "packageDependencies": [\
+          ["glob", "npm:15.0.5"],\
+          ["minimatch", "npm:11.0.13"],\
+          ["path-scurry", "npm:4.1.2"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -15805,16 +15786,6 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["jackspeak", [\
-      ["npm:4.2.3", {\
-        "packageLocation": "./.yarn/cache/jackspeak-npm-4.2.3-f109d7d54c-b5c0c414f1.zip/node_modules/jackspeak/",\
-        "packageDependencies": [\
-          ["@isaacs/cliui", "npm:9.0.0"],\
-          ["jackspeak", "npm:4.2.3"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
     ["jake", [\
       ["npm:10.9.4", {\
         "packageLocation": "./.yarn/cache/jake-npm-10.9.4-970487a1c4-bb52f00034.zip/node_modules/jake/",\
@@ -16993,6 +16964,15 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
+      ["npm:11.0.13", {\
+        "packageLocation": "./.yarn/cache/minimatch-npm-11.0.13-08707e4fdc-4f6e8c5f2a.zip/node_modules/minimatch/",\
+        "packageDependencies": [\
+          ["@isaacs/nonrecursive-glob-match", "npm:1.1.0"],\
+          ["brace-expansion", "npm:5.1.5"],\
+          ["minimatch", "npm:11.0.13"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
       ["npm:3.0.8", {\
         "packageLocation": "./.yarn/cache/minimatch-npm-3.0.8-f3deb724b2-72b226f452.zip/node_modules/minimatch/",\
         "packageDependencies": [\
@@ -17553,15 +17533,6 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
-    ["package-json-from-dist", [\
-      ["npm:1.0.1", {\
-        "packageLocation": "./.yarn/cache/package-json-from-dist-npm-1.0.1-4631a88465-62ba2785eb.zip/node_modules/package-json-from-dist/",\
-        "packageDependencies": [\
-          ["package-json-from-dist", "npm:1.0.1"]\
-        ],\
-        "linkType": "HARD"\
-      }]\
-    ]],\
     ["param-case", [\
       ["npm:3.0.4", {\
         "packageLocation": "./.yarn/cache/param-case-npm-3.0.4-cfb242ad97-ccc053f301.zip/node_modules/param-case/",\
@@ -17720,6 +17691,13 @@ const RAW_RUNTIME_STATE =
           ["lru-cache", "npm:11.5.3"],\
           ["minipass", "npm:7.1.3"],\
           ["path-scurry", "npm:2.0.2"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:4.1.2", {\
+        "packageLocation": "./.yarn/cache/path-scurry-npm-4.1.2-03886de9c5-0e053df25b.zip/node_modules/path-scurry/",\
+        "packageDependencies": [\
+          ["path-scurry", "npm:4.1.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -19674,13 +19652,6 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/signal-exit-npm-3.0.7-bd270458a3-25d272fa73.zip/node_modules/signal-exit/",\
         "packageDependencies": [\
           ["signal-exit", "npm:3.0.7"]\
-        ],\
-        "linkType": "HARD"\
-      }],\
-      ["npm:4.1.0", {\
-        "packageLocation": "./.yarn/cache/signal-exit-npm-4.1.0-61fb957687-41602dce54.zip/node_modules/signal-exit/",\
-        "packageDependencies": [\
-          ["signal-exit", "npm:4.1.0"]\
         ],\
         "linkType": "HARD"\
       }]\
